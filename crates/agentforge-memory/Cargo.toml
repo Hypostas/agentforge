@@ -1,0 +1,13 @@
+[package]
+name = "agentforge-memory"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+async-trait = { workspace = true }
+anyhow = { workspace = true }
+serde = { workspace = true }
+chrono = { workspace = true }
+uuid = { workspace = true }
+
+agentforge-types = { path = "../agentforge-types" }

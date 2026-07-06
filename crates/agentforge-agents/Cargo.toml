@@ -1,0 +1,18 @@
+[package]
+name = "agentforge-agents"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+async-trait = { workspace = true }
+anyhow = { workspace = true }
+chrono = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+serde_yaml = "0.9"
+
+agentforge-types = { path = "../agentforge-types" }
+agentforge-core = { path = "../agentforge-core" }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["full"] }
